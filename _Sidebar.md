@@ -3,4 +3,7 @@
 * [视频相关](https://github.com/bineanzhou/android-dev-doc/wiki/%E8%A7%86%E9%A2%91%E7%9B%B8%E5%85%B3)
 ## 基础知识
 * [Https原理](https://github.com/bineanzhou/android-dev-doc/wiki/Https%E5%8E%9F%E7%90%86)
-* [Android架构](https://github.com/bineanzhou/android-dev-doc/wiki/Android%E6%9E%B6%E6%9E%84)
+* [常用架构](https://github.com/bineanzhou/android-dev-doc/wiki/%E5%B8%B8%E7%94%A8%E6%9E%B6%E6%9E%84)
+* [启动优化](https://github.com/bineanzhou/android-dev-doc/wiki/%E5%90%AF%E5%8A%A8%E4%BC%98%E5%8C%96)
+* [性能优化](https://github.com/bineanzhou/android-dev-doc/wiki/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96)
+* [组件化](https://github.com/bineanzhou/android-dev-doc/wiki/%E7%BB%84%E4%BB%B6%E5%8C%96)
