@@ -1,13 +1,13 @@
-#AIDL是什么？
+# AIDL是什么？
 
 　　AIDL （Android Interface Definition Language）， Android接口定义语言，Android提供的IPC （Inter Process Communication，进程间通信）的一种独特实现。
 
-#什么情况下要使用AIDL
+# 什么情况下要使用AIDL
 
 
 　　使用AIDL只有在你允许来自不同应用的客户端跨进程通信访问你的service，并且想要在你的service种处理**多线程**的时候才是必要的。 如果你不需要执行不同应用之间的IPC并发，你应该通过实现Binder建立你的接口，或者如果你想执行IPC，但是不需要处理多线程。那么使用Messenger实现你的接口。
 
-#定义一个AIDL接口的步骤
+# 定义一个AIDL接口的步骤
 
 　　必须在一个.aidl文件中使用java编程语言语法定义你的AIDL接口，然后在提供service的应用中和任何绑定到这个service的应用中的源代码中（在src目录吓）保存它。
 　　
@@ -29,9 +29,9 @@
 
 > 你的.aidl文件必须被复制到其他应用程序中来让他们访问你service的接口，你必须维护原始接口的支持（向后兼容）。
 
-#用一个实例来分步骤说明
+# 用一个实例来分步骤说明
 
-##在server项目中建立.aidl文件　
+## 在server项目中建立.aidl文件　
 
 ![这里写图片描述](http://img.blog.csdn.net/20160504180944041)
 
@@ -51,7 +51,7 @@ interface IService {
 }
 ```
 
-##在server项目中建立服务类
+## 在server项目中建立服务类
 
 　　当你编译你的应用时，Android SDK工具生成一个.java接口文件用你的.aidl文件命名生成的接口包含一个名字为Stub的子类，这是一个它父类的抽象实现，并且声明了.aidl中所有的方法。
 　　
@@ -83,7 +83,7 @@ public class AIDLService extends Service {
     }
 ```
 
-##在server项目AndroidManifest中申明Service 
+## 在server项目AndroidManifest中申明Service 
 
 ```
 <service 
@@ -94,7 +94,7 @@ public class AIDLService extends Service {
         </service>
 ```
 
-##把server项目中的aidl文件带包拷贝到client项目中（包名要相同）
+## 把server项目中的aidl文件带包拷贝到client项目中（包名要相同）
 
 ![这里写图片描述](http://img.blog.csdn.net/20160504181850678) 
 
