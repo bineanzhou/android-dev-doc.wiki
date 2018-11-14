@@ -2,7 +2,7 @@
 
 Android手机开机执行过程图：
 
-![这里写图片描述](https://camo.githubusercontent.com/5e50ee981850f56c2a5feaaa82a0386f434ead92/687474703a2f2f696d672e626c6f672e6373646e2e6e65742f3230313630363033313333363231393831)　
+![这里写图片描述](http://img.blog.csdn.net/20160603133621981)　
 
 从开机到桌面的过程为：
 
