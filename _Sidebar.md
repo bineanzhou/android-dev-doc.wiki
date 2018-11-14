@@ -15,4 +15,5 @@
 * [Android缓存机制](https://github.com/bineanzhou/android-dev-doc/wiki/Android-%E7%BC%93%E5%AD%98%E6%9C%BA%E5%88%B6)
 * [自定义View](https://github.com/bineanzhou/android-dev-doc/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89View)
 * [自定义ViewGroup](https://github.com/bineanzhou/android-dev-doc/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ViewGroup)
+* [Android启动过程](https://github.com/bineanzhou/android-dev-doc/wiki/Android%E5%90%AF%E5%8A%A8%E8%BF%87%E7%A8%8B)
 ### Java
