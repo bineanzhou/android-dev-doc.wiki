@@ -56,7 +56,7 @@
 > 从以上过程中可以看出，dispatchTouchEvent无论返回true还是false，事件都不再进行分发，只有当其返回super.dispatchTouchEvent(ev)，才表明其具有向下层分发的愿望，但是是否能够分发成功，则需要经过事件拦截onInterceptTouchEvent的审核。事件是否向上传递处理是由onTouchEvent的返回值决定的。
 
 
-![这里写图片描述](http://img.blog.csdn.net/20160428161104339)
+![这里写图片描述](http://s3.51cto.com/wyfs02/M01/9C/72/wKioL1lwbQvB_PqAAACap8s0AT4433.jpg-wh_651x-s_4288604565.jpg)
 
 （图来自网络）
 
