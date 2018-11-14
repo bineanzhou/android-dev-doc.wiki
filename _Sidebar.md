@@ -12,4 +12,6 @@
 * [AIDL使用介绍](https://github.com/bineanzhou/android-dev-doc/wiki/AIDL%E7%9A%84%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B5%E5%92%8C%E5%AE%9E%E4%BE%8B%E4%BB%8B%E7%BB%8D)
 * [Android事件分发](https://github.com/bineanzhou/android-dev-doc/wiki/Android-View%E4%BA%8B%E4%BB%B6%E5%88%86%E5%8F%91%E6%9C%BA%E5%88%B6%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90)
 * [Android 异步消息处理机制](https://github.com/bineanzhou/android-dev-doc/wiki/Android-%E5%BC%82%E6%AD%A5%E6%B6%88%E6%81%AF%E5%A4%84%E7%90%86%E6%9C%BA%E5%88%B6)
+* [Android缓存机制](https://github.com/bineanzhou/android-dev-doc/wiki/Android-%E7%BC%93%E5%AD%98%E6%9C%BA%E5%88%B6)
+* [自定义ViewGroup](https://github.com/bineanzhou/android-dev-doc/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ViewGroup)
 ### Java
