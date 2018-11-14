@@ -9,4 +9,5 @@
 * [启动优化](https://github.com/bineanzhou/android-dev-doc/wiki/%E5%90%AF%E5%8A%A8%E4%BC%98%E5%8C%96)
 * [性能优化](https://github.com/bineanzhou/android-dev-doc/wiki/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96)
 * [组件化](https://github.com/bineanzhou/android-dev-doc/wiki/%E7%BB%84%E4%BB%B6%E5%8C%96)
+* [AIDL使用介绍](https://github.com/bineanzhou/android-dev-doc/wiki/AIDL%E7%9A%84%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B5%E5%92%8C%E5%AE%9E%E4%BE%8B%E4%BB%8B%E7%BB%8D)
 ### Java
