@@ -20,4 +20,5 @@
 * [BroadcastReceiver](https://github.com/bineanzhou/android-dev-doc/wiki/BroadcastReceiver)
 * [ContentProvider](https://github.com/bineanzhou/android-dev-doc/wiki/ContentProvider)
 * [Fragment解析](https://github.com/bineanzhou/android-dev-doc/wiki/Fragment%E8%A7%A3%E6%9E%90)
+* [IntentService解析](https://github.com/bineanzhou/android-dev-doc/wiki/IntentService%E8%A7%A3%E6%9E%90)
 ### Java
