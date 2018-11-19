@@ -25,3 +25,4 @@
 * [ArrayList、LinkedList、Vector的区别](https://github.com/bineanzhou/android-dev-doc/wiki/ArrayList%E3%80%81LinkedList%E3%80%81Vector%E7%9A%84%E5%8C%BA%E5%88%AB)
 * [Hashcode的作用](https://github.com/bineanzhou/android-dev-doc/wiki/Hashcode%E7%9A%84%E4%BD%9C%E7%94%A8)
 * [四种引用，强弱软虚，用到的场景](https://github.com/bineanzhou/android-dev-doc/wiki/%E5%9B%9B%E7%A7%8D%E5%BC%95%E7%94%A8%EF%BC%8C%E5%BC%BA%E5%BC%B1%E8%BD%AF%E8%99%9A%EF%BC%8C%E7%94%A8%E5%88%B0%E7%9A%84%E5%9C%BA%E6%99%AF)
+* [ThreadLocal的使用规则和源码分析](https://github.com/bineanzhou/android-dev-doc/wiki/ThreadLocal%E7%9A%84%E4%BD%BF%E7%94%A8%E8%A7%84%E5%88%99%E5%92%8C%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90)
