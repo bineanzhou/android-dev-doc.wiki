@@ -23,3 +23,4 @@
 * [IntentService解析](https://github.com/bineanzhou/android-dev-doc/wiki/IntentService%E8%A7%A3%E6%9E%90)
 ### Java
 * [ArrayList、LinkedList、Vector的区别](https://github.com/bineanzhou/android-dev-doc/wiki/ArrayList%E3%80%81LinkedList%E3%80%81Vector%E7%9A%84%E5%8C%BA%E5%88%AB)
+* [Hashcode的作用](https://github.com/bineanzhou/android-dev-doc/wiki/Hashcode%E7%9A%84%E4%BD%9C%E7%94%A8)
