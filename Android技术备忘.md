@@ -1,6 +1,5 @@
 ###  目录
-- [ADB](#ADB)
-
+* [ADB](#ADB)
 ### ADB
 *  打印当前运行的activity<br>
 `adb shell dumpsys window|findstr mCurrent`
