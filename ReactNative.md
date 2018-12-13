@@ -1,0 +1,1 @@
+[官方文档](https://reactnative.cn/docs/getting-started.html)
