@@ -15,3 +15,5 @@ make sure the sub module save location folder name is different than the origina
 *  Step 5: You will get a message like this<br>
 click on add root
 now you can see multiple git repositories at the right bottom of the android studio
+### 证书转换
+openssl x509 -inform der -in old.cer -out  new.pem
