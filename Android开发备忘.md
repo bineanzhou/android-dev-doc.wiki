@@ -17,3 +17,10 @@ click on add root
 now you can see multiple git repositories at the right bottom of the android studio
 ### 证书转换
 `openssl x509 -inform der -in old.cer -out  new.pem`
+
+## 如何导出ANR
+ANR目录文件导出方法
+
+adb bugreport anrlog.zip
+
+索关键字： "VM TRACES AT LAST ANR"
